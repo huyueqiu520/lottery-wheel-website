@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>转盘抽奖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>转盘抽奖</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">转盘抽奖</a></li>
+                <li><a href="content.html">内容设置</a></li>
+                <li><a href="settings.html">属性设置</a></li>
+            </ul>
+        </nav>
+        <div class="wheel-container">
+            <canvas id="wheel" width="400" height="400"></canvas>
+            <button id="spin-btn">开始抽奖</button>
+        </div>
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

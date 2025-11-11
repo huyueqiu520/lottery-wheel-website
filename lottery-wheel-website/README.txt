@@ -1,0 +1,1 @@
+Please click on "index.html" to launch the website

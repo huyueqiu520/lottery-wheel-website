@@ -1,0 +1,30 @@
+{
+  "name": "lottery-wheel-website",
+  "version": "1.0.0",
+  "description": "A simple and interactive lottery wheel web application built with HTML, CSS, and JavaScript.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/lottery-wheel-website.git"
+  },
+  "keywords": [
+    "lottery",
+    "wheel",
+    "canvas",
+    "javascript",
+    "html",
+    "css",
+    "web-app",
+    "frontend"
+  ],
+  "author": "Lottery Wheel Website Contributors",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/username/lottery-wheel-website/issues"
+  },
+  "homepage": "https://github.com/username/lottery-wheel-website#readme"
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>转盘属性设置</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>转盘属性设置</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">转盘抽奖</a></li>
+                <li><a href="content.html">内容设置</a></li>
+                <li><a href="settings.html" class="active">属性设置</a></li>
+            </ul>
+        </nav>
+        <div class="settings">
+            <h2>转盘设置</h2>
+            <div class="setting-group">
+                <label for="rotation-duration">旋转时长 (秒):</label>
+                <input type="number" id="rotation-duration" min="1" max="20" value="5">
+            </div>
+            <div class="setting-group">
+                <label for="rotation-count">旋转圈数:</label>
+                <input type="number" id="rotation-count" min="1" max="20" value="5">
+            </div>
+            <div class="setting-group">
+                <label for="wheel-size">转盘大小 (px):</label>
+                <input type="number" id="wheel-size" min="200" max="800" value="400">
+            </div>
+            <button id="save-settings">保存设置</button>
+        </div>
+    </div>
+    <script src="settings.js"></script>
+</body>
+</html>
